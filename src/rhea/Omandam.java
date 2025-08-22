@@ -12,7 +12,7 @@ public class Omandam {
        
         Scanner scanner = new Scanner(System.in);
 
-        System.out.print("Enter price of item:"); 
+        System.out.print("Enter price of item: "); 
         double hourlyWage = scanner.nextDouble();
 
         System.out.print("Enter quantity: ");
