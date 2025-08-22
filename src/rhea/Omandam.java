@@ -5,7 +5,7 @@ import java.util.Scanner;
 
 public class Omandam {
   
-    public class DailyPayCalculator {
+    public class Calculator {
     
 }
     public static void main(String[] args) {
